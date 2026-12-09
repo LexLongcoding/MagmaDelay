@@ -1,0 +1,23 @@
+MAGMA DELAY - Windows (64-bit)
+==============================
+
+VST3 PLUGIN
+  1. Copy the whole "Magma Delay.vst3" folder to:
+       C:\Program Files\Common Files\VST3\
+     (Windows will ask for administrator permission - click Continue.)
+  2. In your DAW, rescan plugins. Magma Delay appears as an effect (Delay).
+
+STANDALONE
+  Double-click "Magma Delay.exe" - no install needed.
+  Click "Options" (top-left) -> "Audio/MIDI Settings..." to choose your audio input and output.
+
+  Windows may show "Windows protected your PC" the first time, because the app
+  isn't signed with a paid code-signing certificate. Click "More info" ->
+  "Run anyway". This only happens once.
+
+MANUAL
+  See MagmaDelay-User-Manual.pdf for every control, the LFO, Lo-Fi mode and the lava lamp.
+
+LICENSE
+  Magma Delay is free, open-source software under the GNU AGPL v3.0 or later
+  (see LICENSE.txt). Source code: https://github.com/LexLongcoding/MagmaDelay

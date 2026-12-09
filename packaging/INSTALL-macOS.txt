@@ -1,0 +1,28 @@
+MAGMA DELAY - macOS (Apple Silicon + Intel, macOS 10.13 or later)
+=================================================================
+
+PLUGINS
+  Copy each plugin to its folder (in Finder: Go -> Go to Folder..., paste the path):
+    "Magma Delay.vst3"       ->  ~/Library/Audio/Plug-Ins/VST3/
+    "Magma Delay.component"  ->  ~/Library/Audio/Plug-Ins/Components/   (Audio Unit: Logic, GarageBand, Ableton...)
+  Then rescan plugins in your DAW (Logic: restart it; it validates the AU on launch).
+
+STANDALONE
+  Drag "Magma Delay.app" to Applications and open it.
+
+IF macOS SAYS THE FILES "CAN'T BE OPENED" OR ARE "DAMAGED"
+  The downloads aren't notarized with a paid Apple developer certificate, so macOS
+  quarantines them. After copying, open Terminal and run:
+
+    xattr -dr com.apple.quarantine ~/Library/Audio/Plug-Ins/VST3/"Magma Delay.vst3"
+    xattr -dr com.apple.quarantine ~/Library/Audio/Plug-Ins/Components/"Magma Delay.component"
+    xattr -dr com.apple.quarantine /Applications/"Magma Delay.app"
+
+  Then rescan / reopen. This only needs doing once per version.
+
+MANUAL
+  See MagmaDelay-User-Manual.pdf for every control, the LFO, Lo-Fi mode and the lava lamp.
+
+LICENSE
+  Magma Delay is free, open-source software under the GNU AGPL v3.0 or later
+  (see LICENSE.txt). Source code: https://github.com/LexLongcoding/MagmaDelay

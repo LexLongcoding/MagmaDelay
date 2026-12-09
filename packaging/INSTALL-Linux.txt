@@ -1,0 +1,18 @@
+MAGMA DELAY - Linux (x86-64)
+============================
+
+VST3 PLUGIN
+  Copy the whole "Magma Delay.vst3" folder to ~/.vst3/  (create it if needed):
+    mkdir -p ~/.vst3 && cp -r "Magma Delay.vst3" ~/.vst3/
+  Rescan plugins in your DAW (Bitwig, Reaper, Ardour, Carla...).
+
+STANDALONE
+  Run ./"Magma Delay"  (chmod +x it first if your file manager dropped the permission).
+  Audio settings are under "Options" (top-left). ALSA and JACK are supported.
+
+MANUAL
+  See MagmaDelay-User-Manual.pdf for every control, the LFO, Lo-Fi mode and the lava lamp.
+
+LICENSE
+  Magma Delay is free, open-source software under the GNU AGPL v3.0 or later
+  (see LICENSE.txt). Source code: https://github.com/LexLongcoding/MagmaDelay
